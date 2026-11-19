@@ -64,8 +64,16 @@
       </div>
       {{- end }}
       <div class="app-header-footer">
-        <p class="app-header-build">build {{ now | time.Format "2006-01-02 15:04:05" }}</p>
-        <button onclick="scrollToTop(event)" class="app-header-back-to-top">{{ partial "icon.html" (dict "ctx" . "name" "chevron-up" "title" "Back to top") }}back to top</button>
+        {{ if .IsHome }}
+          <p class="app-header-build">
+            build {{ now | time.Format "2006-01-02 15:04:05" }}
+          </p>
+        {{ end }}
+
+        <button onclick="scrollToTop(event)" class="app-header-back-to-top">
+          {{ partial "icon.html" (dict "ctx" . "name" "chevron-up" "title" "Back to top") }}
+          back to top
+        </button>
       </div>
     </header>
     <main class="app-container">
