@@ -1,4 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on ribas89</title><link>/posts/</link><description>Recent content in Posts on ribas89</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 18 Nov 2026 23:32:50 -0300</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>dockcheck</title><link>/posts/0006-dockcheck/</link><pubDate>Wed, 18 Nov 2026 23:32:50 -0300</pubDate><guid>/posts/0006-dockcheck/</guid><description>&lt;p&gt;Quick heads-up before Friday: &lt;strong&gt;update your NGINX and OpenJDK versions ASAP.&lt;/strong&gt; Some nasty CVEs just dropped.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on ribas89</title><link>/posts/</link><description>Recent content in Posts on ribas89</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 20 Nov 2026 23:13:00 -0300</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>SMOI</title><link>/posts/0007-smoi/</link><pubDate>Fri, 20 Nov 2026 23:13:00 -0300</pubDate><guid>/posts/0007-smoi/</guid><description>&lt;p&gt;Open WebUI uses around 900mb of RAM, so I shrank it to a 20mb little guy :)&lt;/p&gt;
+&lt;p&gt;I called it &lt;strong&gt;SMOI - Small Open WebUI&lt;/strong&gt;. &lt;a href="https://github.com/ribas89/smoi"&gt;https://github.com/ribas89/smoi&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;figure&gt;
+ &lt;a href="../posts/0007-smoi/smoi.webp" target="_blank" rel="noopener noreferrer"&gt;
+ &lt;img src="../posts/0007-smoi/smoi.webp" alt="SMOI interface" title="SMOI interface" aria-label="SMOI interface"&gt;
+ &lt;/a&gt;
+ &lt;figcaption&gt;SMOI interface&lt;/figcaption&gt;
+&lt;/figure&gt;&lt;/p&gt;</description></item><item><title>dockcheck</title><link>/posts/0006-dockcheck/</link><pubDate>Wed, 18 Nov 2026 23:32:50 -0300</pubDate><guid>/posts/0006-dockcheck/</guid><description>&lt;p&gt;Quick heads-up before Friday: &lt;strong&gt;update your NGINX and OpenJDK versions ASAP.&lt;/strong&gt; Some nasty CVEs just dropped.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;NGINX (HTTP/2)&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;CVE-2026-123633&lt;/li&gt;
