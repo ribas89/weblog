@@ -1,5 +1,5 @@
 {
-  "title": "SMOI",
+  "title": "SMOI - Small Open WebUI.",
   "publishDate": "2026-11-20T23:13:00-03:00",
   "categories": ["posts"]
 }
@@ -8,7 +8,7 @@ Open WebUI uses around 900mb of RAM, so I shrank it to a 20mb little guy :)
 
 I called it **SMOI - Small Open WebUI**. [https://github.com/ribas89/smoi](https://github.com/ribas89/smoi)
 
-![SMOI interface](smoi.webp)
+![Hey little buddy](smoi.webp)
 
 <!--more-->
 
